@@ -125,19 +125,9 @@ B.Tech – Computer Science and Engineering
 ## License
 
 This project is available for educational and learning purposes.
+
+
 ## Screenshots
-
-### Dashboard
-![Dashboard](assets/screenshots/dashboard.png)
-
-### Document Upload
-![Document Upload](assets/screenshots/upload.png)
-
-### AI Chat
-![AI Chat](assets/screenshots/chat.png)
-
-### Source Citations
-![Source Citations](assets/screenshots/sources.png)## Screenshots
 
 ### Dashboard
 ![Dashboard](assets/screenshots/dashboard.png)

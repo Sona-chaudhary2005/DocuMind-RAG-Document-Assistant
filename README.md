@@ -126,7 +126,6 @@ B.Tech – Computer Science and Engineering
 
 This project is available for educational and learning purposes.
 
-
 ## Screenshots
 
 ### Dashboard
